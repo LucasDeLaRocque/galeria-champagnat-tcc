@@ -1,0 +1,24 @@
+# Dados da loja (não versionar: têm CPF/CNPJ e nomes de clientes)
+*.csv
+*.xls
+*.xlsx
+*.db
+*.log
+saida_etl/
+saida_etl_v2/*
+!saida_etl_v2/relatorioAED.py
+saida_modelagem/
+resultados/
+graficos/
+backtest_origem_movel/origens/
+backtest_origem_movel/logs/
+atualizacao_mensal/meses/
+atualizacao_mensal/exportacao/
+sistema/dados/
+
+# Python e sistema
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

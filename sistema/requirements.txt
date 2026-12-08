@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+xgboost>=2.0        # só para refazer a previsão
+statsforecast>=1.7  # só para refazer a previsão (AutoARIMA)
+fastapi>=0.110      # API do dashboard
+uvicorn>=0.27       # servidor que roda a API
